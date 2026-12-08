@@ -2,7 +2,7 @@
   "version_code": 45,
   "version_name": "6.1.5",
   "super_lock": true,
-  "mandatory": true,
+  "mandatory": false,
   "update_url": "https://t.me/TheLoneSpiderDev/20",
   "direct_url": "https://www.mediafire.com/file/h0ic3pjsezb9yk3/FixWhatsapp.apk/file",
   "remote_link": "https://otg-adb-bridge.pages.dev",

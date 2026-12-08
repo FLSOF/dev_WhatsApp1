@@ -1,1 +1,12 @@
-
+{
+  "version_code": 45,
+  "version_name": "6.1.5",
+  "super_lock": false,
+  "update_url": "https://t.me/dev_mishari0",
+  "direct_url": "https://mediafire.com",
+  "remote_link": "https://t.me/dev_mishari0",
+  "title": "تحديث جديد متوفر ⚠️",
+  "message": "يتوفر إصدار جديد من تطبيق ADB Tool يحتوي على تحسينات أمنية وإصلاحات هامة.",
+  "title_en": "New Update Available ⚠️",
+  "message_en": "A new version of ADB Tool is available with important security improvements and fixes."
+}

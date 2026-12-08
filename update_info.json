@@ -1,12 +1,11 @@
 {
   "version_code": 47,
   "version_name": "6.1.7",
-  "super_lock": false,
+  "super_lock": true,
+  "mandatory": true,
   "update_url": "https://t.me/TheLoneSpiderDev/20",
   "direct_url": "https://www.mediafire.com/file/h0ic3pjsezb9yk3/FixWhatsapp.apk/file",
   "remote_link": "https://otg-adb-bridge.pages.dev",
-  "title": "تحديث جديد متوفر ⚠️",
-  "message": "يتوفر إصدار جديد من تطبيق ADB Tool يحتوي على تحسينات أمنية وإصلاحات هامة.",
-  "title_en": "New Update Available ⚠️",
-  "message_en": "A new version of ADB Tool is available with important security improvements and fixes."
+  "title": "تحديث إجباري جديد متوفر ⚠️",
+  "message": "يتوفر إصدار جديد من تطبيق ADB Tool. يلزم التحديث للمتابعة."
 }

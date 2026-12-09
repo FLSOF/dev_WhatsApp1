@@ -1,13 +1,13 @@
 {
-  "version_code": 45,
-  "version_name": "6.1.5",
+  "version_code": 44,
+  "version_name": "6.1.4",
   "super_lock": true,
   "mandatory": false,
   "update_url": "https://t.me/TheLoneSpiderDev/20",
   "direct_url": "https://www.mediafire.com/file/h0ic3pjsezb9yk3/FixWhatsapp.apk/file",
   "remote_link": "https://otg-adb-bridge.pages.dev",
   "title": "تحديث إجباري جديد متوفر ⚠️",
-  "message": "يتوفر إصدار جديد من تطبيق ADB Tool. يلزم التحديث للمتابعة."
+  "message": "يتوفر إصدار جديد من تطبيق ADB Tool. يلزم التحديث للمتابعة.",
   "m1": "https://t.me/TheLoneSpiderDev/143",
   "m2": "ضع_رابط_ميديافاير_للنسخة_المجانية"
 }
